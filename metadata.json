@@ -1,0 +1,5 @@
+{
+  "name": "Ozon Delivery Optimizer",
+  "description": "Interactive tool for calculating and optimizing average delivery times across Ozon logistics clusters.",
+  "requestFramePermissions": []
+}
